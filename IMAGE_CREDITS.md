@@ -1,0 +1,72 @@
+# Image Credits
+
+This project uses motorcycle images sourced from various websites for educational and portfolio purposes.
+
+Images are used to help identify motorcycle manufacturers, models, and categories throughout the Power BI dashboard.
+
+## Image Sources
+'Sheet1'[Model]="Ninja 400","https://cdnmedia.endeavorsuite.com/images/catalogs/22815/products/detail/a6d38b9c-19bf-44d7-9541-b30b2b571863.jpg",
+'Sheet1'[Model]="z400","https://cdnmedia.endeavorsuite.com/images/catalogs/22815/products/detail/1c29b1c5-7172-4960-bfd1-c3cfac234b78.jpg",
+'Sheet1'[Model]="z500","https://crs1.powersporttechnologies.com/photogallery/1225023_1729745693_BLK-GRY-RED.jpg",
+'Sheet1'[Model]="Ninja 500","https://assets.roadrunner.travel/img/2024/02/24EX500G_242RD1DRF3CG_A_11.high.jpeg",
+'Sheet1'[Model]="z650","https://content2.kawasaki.com/ContentStorage/KMC/Products/9531/a494dae3-da56-4288-b408-d0e89cb752c6.png?w=767",
+'Sheet1'[Model]="Ninja 650","https://content2.kawasaki.com/ContentStorage/KMC/Products/9332/70e5f6dc-5425-4f0b-bf85-96c1164b5376.png?w=767",
+'Sheet1'[Model]="z900","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/trimsdb/19786751-9964371-122367441.jpg",
+'Sheet1'[Model]="zx4r","https://content2.kawasaki.com/ContentStorage/KMC/Products/9521/c6d4151c-c4e8-4ad9-a6ac-78ac681002c7.png?w=767",
+'Sheet1'[Model]="zx6r","https://content2.kawasaki.com/ContentStorage/KMC/Products/9327/5d8680d1-c01b-461c-806c-7ad53c6f271d.png?w=767",
+'Sheet1'[Model]="zx10r","https://content2.kawasaki.com/ContentStorage/KMC/Products/9330/854af761-dfdb-4e7c-816b-e551f6ff3633.png?w=767",
+'Sheet1'[Model]="zH2","https://i0.wp.com/www.asphaltandrubber.com/wp-content/uploads/2019/10/2020-kawasaki-zh2-1.jpg?fit=1881%2C1412&ssl=1",
+'Sheet1'[Model]="Ninja H2","https://www.cycleworld.com/resizer/YURilW2hPu-87b8Wck5Om9b50Z8=/arc-photo-octane/arc3-prod/public/YHU4FEQ4H5EC3JY77AW6N2VJVU.jpg",
+'Sheet1'[Model]="RC 390","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/trimsdb/22122301-10634801-133593941.jpg",
+'Sheet1'[Model]="Duke 390","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/trimsdb/21823031-10569291-132200931.jpg",
+'Sheet1'[Model]="Duke 790","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/trimsdb/21648501-10507511-131368381.jpg",
+'Sheet1'[Model]="Duke 890","https://www.cycleworld.com/resizer/G1kumn-95Ds0ekSrmtszNe1L6Qw=/arc-photo-octane/arc3-prod/public/43HITIBKPZHBBGZWCWSE2AD2XQ.jpg",
+'Sheet1'[Model]="SuperDuke 1390","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/trimsdb/21919371-10608351-132773551.jpg",
+'Sheet1'[Model]="R3","https://www.ridenative.com/cdn/shop/products/Yamaha-YZF-R3_Native_moto_california.jpg?v=1679446857",
+'Sheet1'[Model]="MT03","https://cloudfront-us-east-1.images.arcpublishing.com/octane/URDEKKQB55HELHTEMHBJCKZGLA.jpg",
+'Sheet1'[Model]="R6","https://ultimatemotorcycling.com/wp-content/uploads/2018/10/2018-Yamaha-YZF-R6-Review-suspersport-motorcycle-13.jpg",
+'Sheet1'[Model]="R7","https://global.yamaha-motor.com/news/2021/0519/img/pic_main.jpg",
+'Sheet1'[Model]="MT07","https://www.cycleworld.com/resizer/S52z_3iww0CQDuDHiqatRNT3i-U=/1440x0/filters:focal(972x609:982x619)/cloudfront-us-east-1.images.arcpublishing.com/octane/M7IUOYM2IJCODGLHCOJH56F7AM.jpg",
+'Sheet1'[Model]="R9","https://www.roadracingworld.com/wp-content/uploads/2024/10/11_2025_YZFR9SW_BWP1_US_04_YY_09_RGB_1728425154.jpg",
+'Sheet1'[Model]="Mt09","https://www.roadracingworld.com/wp-content/uploads/2020/10/21_mt-09_storm-fluo_s3_rgb_1603814906.jpg",
+'Sheet1'[Model]="R1","https://www.roadracingworld.com/wp-content/uploads/2024/09/11_2025_YZFR1S1L_DPBMC_US_12_YY_34_1726677543.jpg",
+'Sheet1'[Model]="MT10","https://ultimatemotorcycling.com/wp-content/uploads/2020/05/2020-Yamaha-MT-10-naked-sport-motorcycle-2.jpg",
+'Sheet1'[Model]="RS 457","https://wlassets.aprilia.com/wlassets/aprilia/master/Range/RS_457/family_page/tab/Aprilia_RS-457_tabs_900x675_moto-intera_1/original/Aprilia_RS-457_tabs_900x675_moto-intera_2.png?1711021146695",
+'Sheet1'[Model]="RS 660","https://cdpcdn.dx1app.com/products-private/prod/3b5fbce2-5393-433a-bc32-48b06c95531e/c08854bf-b204-45b5-890e-b0dd0147d2fc/00000000-0000-0000-0000-000000000000/a165e54d-052e-4b39-8de7-b22001333599/2000000001.jpg",
+'Sheet1'[Model]="Tuono 660","https://cloudfront-us-east-1.images.arcpublishing.com/octane/N6VS456K4VE6VJXXYAOJNGHTUM.jpg",
+'Sheet1'[Model]="Tuono V4","https://www.cycleworld.com/resizer/TnGMfpa-wBsV4fdG07atwGalodc=/arc-photo-octane/arc3-prod/public/UXZRANTNJ5AGZH6R576CHS6U3I.jpg",
+'Sheet1'[Model]="RS V4","https://www.roadracingworld.com/wp-content/uploads/2024/11/05-Aprilia-RSV4-Factory_1730818091.jpg",
+'Sheet1'[Model]="Gsx 8s","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx-8s/2024/gallery/gsx800rqm4_qt7_diagonal_2400x1600.png",
+'Sheet1'[Model]="GsxS750","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx-s750/2022/gallery/gsx-s750_m2_ykv_diagonal_2400x1600.png",
+'Sheet1'[Model]="Tuono 457","https://www.cycleworld.com/resizer/1jjZdzRMIjqeZqAqcFGBDd0Lya8=/arc-photo-octane/arc3-prod/public/YKRBGAXEG5DOPIG5B7ANIROI4U.jpg",
+'Sheet1'[Model]="GsxS1000","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx-s1000a/2024/gallery/gsx-s1000_m4_qka_diagonal_2400x1600.png",
+'Sheet1'[Model]="GsxR600","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx-r600/2024/gallery/gsx-r600m4_b5n_diagonal_2400x1600.png",
+'Sheet1'[Model]="GsxR750","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx-r750/2025/gallery/gsx-r750zm5_bth_diagonal_2400x1600.png?w=1280&hash=D32B26F30E388966D7760F972C4C2024",
+'Sheet1'[Model]="GsxR1000","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx-r1000a/2025/gallery/gsx-r1000am5_qka_diagonal_2400x1600.png?w=1280&hash=927979EF145F3634CD6DE4ACB99D044E",
+'Sheet1'[Model]="Hayabusa","https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx1300r_hayabusa/2023/color-gallery/gsx1300rrm3_blk_single_seat_cowl_diagonal_2400x1600.png",
+'Sheet1'[Model]="CB300r","https://i0.wp.com/www.asphaltandrubber.com/wp-content/uploads/2017/11/2018-Honda-CB300R-24-scaled.jpg?fit=2560%2C1707&ssl=1",
+'Sheet1'[Model]="CBR300R","https://www.motorcyclistonline.com/resizer/kmy-g2TXeWIRZgNwWF9asuDLS5c=/1037x0/smart/cloudfront-us-east-1.images.arcpublishing.com/octane/NDGFEGTANOJSUZPDE642YXCJ3A.jpg",
+'Sheet1'[Model]="CB500f","https://cloudfront-us-east-1.images.arcpublishing.com/octane/DC46C6GI5ZHVRCIDRQT3PXWWUI.jpg",
+'Sheet1'[Model]="CBR500r","https://www.roadracingworld.com/wp-content/uploads/2024/04/A-2024-model-Honda-CBR500R.-Photo-courtesy-American-Honda_1714498469.jpg",
+'Sheet1'[Model]="CB650r","https://powersports.honda.com/motorcycle/standard/-/media/products/family/cb650r/gallery/extended/cb650r/2024/2024-cb650r-expanding-gallery-04-1920x912.jpg",
+'Sheet1'[Model]="CBR650r","https://wieck-honda-production.s3.amazonaws.com/photos/35b6cc07e51e4ea3a2af1ba9bf4ad72292dbfe65/thumbnail-364x204.jpg",
+'Sheet1'[Model]="CBR600r","https://i0.wp.com/www.asphaltandrubber.com/wp-content/uploads/2020/08/2021-Honda-CBR600RR-11.jpg?fit=1600%2C1067&ssl=1",
+'Sheet1'[Model]="CB1000r","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/A4/3B/A43B5E65-050C-4BCD-9231-A54BDB1FC848.jpg",
+'Sheet1'[Model]="CBR1000rr","https://www.slashgear.com/img/gallery/honda-cbr1000rr-r-fireblade-sp-review-turns-every-road-into-a-track/l-intro-1695055262.jpg",
+'Sheet1'[Model]="CB1000 Hornet","https://c.ndtvimg.com/2024-10/6q06k87_honda-cb1000-hornet_625x300_16_October_24.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=738",
+'Sheet1'[Model]="Monster","https://cdn.shopify.com/s/files/1/0027/1309/2161/files/Monster_1200_new_600x600.jpg?v=1553291362",
+'Sheet1'[Model]="Streetfighter V2","https://images.ctfassets.net/x7j9qwvpvr5s/25pv6MJiqJzJFiQrdNvVlm/b6dc94ac2d1bb6f139bf0b8af4b3404c/Accessori-SF-V2-cover-img-large-1920x960.jpg",
+'Sheet1'[Model]="Streetfighter V4","https://imgd.aeplcdn.com/1280x720/n/cw/ec/172479/streetfighter-v4-right-front-three-quarter.jpeg?isig=0",
+'Sheet1'[Model]="Penagali V4","https://www.roadracingworld.com/wp-content/uploads/2022/07/DUCATI_PANIGALE_V4S_STATIC_001_UC355519_High_1657552868-e1657552884731.jpg",
+'Sheet1'[Model]="G310R","https://mediapool.bmwgroup.com/cache/P9/202011/P90407648/P90407648-the-new-bmw-g-310-r-base-colour-cosmic-black-11-2020-600px.jpg",
+'Sheet1'[Model]="S1000R","https://www.datocms-assets.com/119921/1714552272-bmw-s1000r-2021-details-price-spec-4.jpg?auto=format&w=740",
+'Sheet1'[Model]="S1000RR","https://cloudfront-us-east-1.images.arcpublishing.com/octane/MNQOT7F4LBG2VL4AERJLDADNFM.jpg",
+'Sheet1'[Model]="Daytona 660","https://ridermagazine.com/wp-content/uploads/2024/04/2024-Triumph-Daytona-660-review-13.jpg",
+'Sheet1'[Model]="Street Triple R","https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/motorcycles/roadsters-supersports/my23/street%20triple/765%20r%20variant/step%20carousel/street-triple-765-r-step-carousel-2-1410x793.jpg",
+'Sheet1'[Model]="Speed Triple 1200 RS","https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/47/FB/47FB7F54-D880-4F56-86B9-874F80920AE4.jpg",
+'Sheet1'[Model]="Trident 660","https://motodemic.com/wp-content/uploads/2022/10/002_Trident-660-adaptive-headlight-upgrade.jpg"
+)
+
+## Disclaimer
+
+All motorcycle images belong to their respective copyright holders. This project is an independent data analysis project and is not affiliated with any motorcycle manufacturer.
