@@ -63,6 +63,6 @@ It also provided an opportunity to practice data analysis, identify patterns, an
 ## 7. Future Improvements
 
 - Expand the dataset with additional motorcycle models.
+- Make pages more visually appealing.
 - Incorporate more detailed manufacturer specifications.
-- Improve filtering and comparison functionality.
-- Explore additional relationships between motorcycle performance, pricing, and specifications.
+- Incorporate more categories
