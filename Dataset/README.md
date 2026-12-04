@@ -30,11 +30,11 @@ Because the dataset combines information from multiple dealerships, specificatio
 
 Data Collection Method:
 
-Manually reviewed motorcycle listings on dealership websites.
+- Manually reviewed motorcycle listings on dealership websites.
 
-Recorded available specifications, including horsepower, torque, top speed, engine configuration, displacement, and other motorcycle details.
+- Recorded available specifications, including horsepower, torque, top speed, engine configuration, displacement, and other motorcycle details.
 
-Consolidated the information into a single dataset for analysis in Power BI.
+- Consolidated the information into a single dataset for analysis in Power BI.
 
 ## Usage
 
