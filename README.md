@@ -110,6 +110,6 @@ All images remain the property of their respective copyright holders. Attributio
 
 This is an independent motorcycle data analysis project. It is not affiliated with or endorsed by any motorcycle manufacturer.
 
-## 👨‍💻 Author
+## Author
 
 Created as a personal data analytics and Power BI portfolio project.
