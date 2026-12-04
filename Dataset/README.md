@@ -24,7 +24,17 @@ The dataset includes information such as:
 
 ## Data Source
 
-**Original Source:** [Insert dataset source/link here]
+Motorcycle specifications were collected manually from various motorcycle dealership websites. Information was gathered from individual motorcycle listings and manufacturer specifications when available.
+
+Because the dataset combines information from multiple dealerships, specifications and available details may vary between listings.
+
+Data Collection Method:
+
+Manually reviewed motorcycle listings on dealership websites.
+
+Recorded available specifications, including horsepower, torque, top speed, engine configuration, displacement, and other motorcycle details.
+
+Consolidated the information into a single dataset for analysis in Power BI.
 
 ## Usage
 
